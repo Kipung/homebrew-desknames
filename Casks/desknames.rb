@@ -1,6 +1,6 @@
 cask "desknames" do
-  version "0.9.0"
-  sha256 "3ab0c21d3366925dd1f01fedb7c0d0213d15c3ced13ac580d3aa9de9dfa4d57d"
+  version "0.10.0"
+  sha256 "54b0ced10c240227836222b091fa91b282a4c321127d478d36cec0ee35c15abd"
 
   url "https://github.com/Kipung/DeskNames/releases/download/v#{version}/DeskNames-#{version}-arm64.zip"
   name "DeskNames"
